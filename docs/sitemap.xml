@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ikashnitsky.phd/tools.html</loc>
-    <lastmod>2026-11-26T22:30:55.804Z</lastmod>
+    <lastmod>2026-11-29T17:44:15.887Z</lastmod>
   </url>
   <url>
     <loc>https://ikashnitsky.phd/projects.html</loc>
@@ -203,5 +203,21 @@
   <url>
     <loc>https://ikashnitsky.phd/subscribe.html</loc>
     <lastmod>2026-11-25T12:49:21.619Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ikashnitsky.phd/</loc>
+    <lastmod>2026-11-25T12:54:00.996Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ikashnitsky.phd/2026/half-empty/</loc>
+    <lastmod>2026-11-29T17:46:42.301Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ikashnitsky.phd/2026/half-empty/</loc>
+    <lastmod>2026-11-29T17:46:42.301Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ikashnitsky.phd/</loc>
+    <lastmod>2026-11-25T12:54:00.996Z</lastmod>
   </url>
 </urlset>

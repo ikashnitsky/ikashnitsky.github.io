@@ -39,7 +39,7 @@
     "href": "tools.html#files",
     "title": "Tools",
     "section": "files",
-    "text": "files\n\n\n\nLocalSend\n\n\nOpen-source AirDrop alternative for effortless, encrypted file sharing across devices on local Wi-Fi.\n\nCross-Platform\n\n\n\ncroc\n\n\nSimple, end-to-end encrypted peer-to-peer CLI for securely sending files between any two computers anywhere.\n\nCLI\n\n\n\nFreeFileSync\n\n\nReliable, open-source folder comparison and sync tool for fast local, external-drive, and network backups.\n\nDesktop\n\n\n\nWizTree\n\n\nBlazing-fast disk space analyzer for Windows that reads the NTFS Master File Table to map drives in seconds.\n\nWindows\n\n\n\nSquirrelDisk\n\n\nClean, open-source cross-platform disk usage visualizer written in Rust for quick storage cleanups.\n\nDesktop\n\n\n\nFlameshot\n\n\nOpen-source screenshot tool with fast in-place arrows, highlights, and redaction—ideal for tutorials and bug reports.\n\nDesktop"
+    "text": "files\n\n\n\nSwift Explorer\n\n\nFile explorer written in Rust – fast and responsive\n\nWindows and Linux\n\n\n\nLocalSend\n\n\nOpen-source AirDrop alternative for effortless, encrypted file sharing across devices on local Wi-Fi.\n\nCross-Platform\n\n\n\ncroc\n\n\nSimple, end-to-end encrypted peer-to-peer CLI for securely sending files between any two computers anywhere.\n\nCLI\n\n\n\nFreeFileSync\n\n\nReliable, open-source folder comparison and sync tool for fast local, external-drive, and network backups.\n\nDesktop\n\n\n\nWizTree\n\n\nBlazing-fast disk space analyzer for Windows that reads the NTFS Master File Table to map drives in seconds.\n\nWindows\n\n\n\nSquirrelDisk\n\n\nClean, open-source cross-platform disk usage visualizer written in Rust for quick storage cleanups.\n\nDesktop\n\n\n\nFlameshot\n\n\nOpen-source screenshot tool with fast in-place arrows, highlights, and redaction—ideal for tutorials and bug reports.\n\nDesktop"
   },
   {
     "objectID": "tools.html#security",
@@ -95,7 +95,7 @@
     "href": "tools.html#archive",
     "title": "Tools",
     "section": "/archive",
-    "text": "/archive\nTools that I no longer use because I found a better alternative.\n\n\n\nFilePilot\n\n\nNice file explorer for Windows. I use now Swift Explorer which is easier on RAM.\n\nWindows"
+    "text": "/archive\nTools that I no longer use because I found a better alternative.\n\n\n\nFilePilot\n\n\nNice file explorer for Windows. I use now Swift Explorer which is easier on RAM.\n\nWindows\n\n\n\nPake\n\n\nA very convincing idea to pack selected websites as lightweight desktop apps.Speed and responsiveness of the site-apps is great. But the RAM usage goes through the roof.\n\nCross-Platform"
   },
   {
     "objectID": "projects.html",
