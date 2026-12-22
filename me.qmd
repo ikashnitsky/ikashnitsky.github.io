@@ -1,7 +1,7 @@
 ---
 title: "."
 pagetitle: "Demographer at Statistics Denmark"
-description-meta: &desc "Ilya Kashnitsky is a demographer, Senior Researcher at Statistics Denmark and Associate Member of the Leverhulme Centre for Demographic Science, University of Oxford."
+description-meta: &desc "Ilya Kashnitsky is a demographer, Senior Adviser at Statistics Denmark and Associate Member of the Leverhulme Centre for Demographic Science, University of Oxford."
 open-graph:
   description: *desc
 twitter-card:
@@ -53,7 +53,7 @@ I am a demographer.
 
 This site gives an overview of my academic activities.
 
-I am a Senior Researcher at [Statistics Denmark][dst] and an Associate Member at [Leverhulme Centre for Demographic Science][lcds], University of Oxford.
+I am a Senior Adviser at [Statistics Denmark][dst] and an Associate Member at [Leverhulme Centre for Demographic Science][lcds], University of Oxford.
 
 Until recently I was an Assistant Professor at the [Interdisciplinary Centre on Population Dynamics][cpop], University of Southern Denmark, Odense, Denmark. 
 
@@ -92,7 +92,7 @@ Ilya
 
 ***  
 
-<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="ikashnitsky" data-color="#269292" data-emoji="" data-font="Poppins" data-text="Buy me a coffee" data-outline-color="#ffffff" data-font-color="#ffffff" data-coffee-color="#FFDD00" ></script>
+<!-- <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="ikashnitsky" data-color="#269292" data-emoji="" data-font="Poppins" data-text="Buy me a coffee" data-outline-color="#ffffff" data-font-color="#ffffff" data-coffee-color="#FFDD00" ></script> -->
 
 
 
